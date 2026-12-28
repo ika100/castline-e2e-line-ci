@@ -6,5 +6,5 @@ github_org: ika100
 module_name: sandbox
 owner_team: '@ika100'
 platform_marketplace_ref: main
-project_name: castline-e2e-line
+project_name: castline-e2e-line-ci-ci
 python_version: '3.12'
